@@ -20,7 +20,7 @@ python checker.py "MyP@ssw0rd!"  # pass directly (not recommended on shared mach
 ```
 $ python checker.py "Tr0ub4dor&3xyz"
 
-Strength: Very Strong  [████]
+Strength: Very Strong  [█████]
 
 No issues found. Great password!
 ```
